@@ -7,9 +7,9 @@
 
 /**
  * struct hash_node_s - Node of a hash table
- * @key: The key, string
+ * @key: The key
  * @value: The value corresponding to a key
- * @next: A pointer to the next node of the list
+ * @next: Pointer to the next node
  */
 typedef struct hash_node_s
 {
@@ -20,8 +20,8 @@ typedef struct hash_node_s
 
 /**
  * struct hash_table_s - Hash table data structure
- * @size: The size of the array
- * @array: An array of pointers to hash nodes
+ * @size: Size of the array
+ * @array: Array of pointers to hash nodes
  */
 typedef struct hash_table_s
 {
@@ -31,6 +31,7 @@ typedef struct hash_table_s
 
 hash_table_t *hash_table_create(unsigned long int size);
 unsigned long int hash_djb2(const unsigned char *str);
-unsigned long int key_index(const unsigned char *key, unsigned long int size)i;
+unsigned long int key_index(const unsigned char *key, unsigned long int size);
 int hash_table_set(hash_table_t *ht, const char *key, const char *value);
+
 #endif
